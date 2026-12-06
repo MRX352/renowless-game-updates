@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "build": 14,
+  "build": 18,
   "contentRevision": 2,
-  "releaseUrl": "https://github.com/MRX352/renowless-game-updates/releases/tag/v1.3",
+  "releaseUrl": "https://github.com/MRX352/renowless-game-updates/releases/tag/v1.8",
   "stories": [
     "Lia deixou uma transmissão: alguém apagou a lista de evacuação.",
     "Íris encontrou a falha: três relés devem trabalhar em sequência.",
